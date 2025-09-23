@@ -63,4 +63,11 @@ $ cast <subcommand>
 $ forge --help
 $ anvil --help
 $ cast --help
-```
+``` #About 
+ This is a crowd sourcing dApp!
+
+ #Getting started
+
+ ##Quick start
+
+ ##requirements
